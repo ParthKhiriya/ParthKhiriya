@@ -28,7 +28,7 @@
 
 Hi! I'm **Parth Khiriya**, an Electrical Engineering undergraduate at **Indian Institute of Technology (IIT) Jodhpur**, with a strong interest in building intelligent, scalable, and technically challenging systems.
 
-- 🎓 B.Tech in Electrical Engineering | IIT Jodhpur | CGPA: **8.28**
+- 🎓 B.Tech in Electrical Engineering | IIT Jodhpur | CGPA: **8.43**
 - 🤖 Interested in **Agentic AI, Machine Learning, and Intelligent Systems**.
 - 💻 Experienced in building full-stack applications and distributed backend systems.
 - 🧠 Exploring the intersection of AI research, software engineering, and real-world applications.
